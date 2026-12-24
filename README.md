@@ -1,5 +1,5 @@
-# Private website preview
+# Website preview
 
-An encrypted website preview for an invited client. The pages open only with an access code, which is not stored here.
+A website preview for an invited client. The files are scrambled to discourage copying and automated reading. They may not be copied, unscrambled or used with AI tools without written permission.
 
 Pushing to `main` publishes `site/` with GitHub Actions. All rights reserved: see [LICENSE](LICENSE).
