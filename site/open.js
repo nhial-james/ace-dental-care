@@ -10,4 +10,4 @@ const bot=navigator.webdriver||/bot|crawl|spider|scrap|headless|GPT|Claude|anthr
 if(bot){s.textContent="Automated tools are not allowed to open or copy this preview.";return}
 if(!("DecompressionStream" in window)){s.textContent="Please update your browser, or open this link in Chrome.";return}
 if(location.hash.length>18)history.replaceState(null,"",location.pathname);
-const m=u("u8D1wMSSJiLqXFJ9osrTvywB70d8J0O1vuUV2vXXzbM="),x=u("8I0gVQCmnHYiafgb0i7vvWD370ZnQTG1xIIv0EJy0jc=");try{await open(x.map((v,i)=>v^m[i]))}catch{s.textContent="The connection was interrupted. Please reload the page."}})();
+const m=u("nU5gH6rXhl5Lz5vah0PGTiXbvLJxS+e93U6qDo7rWik="),x=u("n/K0JImxe0m9j1H89bopwGEmc4HE6Lb+EYR3KK40fug=");try{await open(x.map((v,i)=>v^m[i]))}catch{s.textContent="The connection was interrupted. Please reload the page."}})();
